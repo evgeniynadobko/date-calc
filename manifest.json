@@ -1,0 +1,9 @@
+{
+  "name": "Калькулятор дати",
+  "short_name": "Калькулятор",
+  "description": "Розрахунок суми дня, місяця та квадрату року",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f2f4f8",
+  "theme_color": "#2563eb"
+}
